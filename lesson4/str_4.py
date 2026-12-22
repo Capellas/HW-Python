@@ -18,7 +18,8 @@ user_name = user_data_parts[0].split(": ")[1].strip()
 user_surname = user_data_parts[1].split(': ')[1].strip()
 user_age = user_data_parts[2].split(': ')[1].strip()
 
-print(f'- {user_name}\n'
+print(
+      f'- {user_name}\n'
       f'- {user_surname}\n'
       f'- {user_age}'
       )
